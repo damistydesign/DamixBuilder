@@ -1,0 +1,22 @@
+footer {
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 2rem;
+  opacity: 0.7;
+  animation: fadeIn 1.2s ease-out;
+}
+
+.copy__link {
+  text-decoration-style: wavy;
+  color: var(--text-light);
+}
+
+/* Modo claro */
+body.light-theme .copy__link {
+  color: var(--primary);
+}
+
+/* Modo Oscuro */
+body.dark-theme footer p {
+  color: var(--light);
+}
